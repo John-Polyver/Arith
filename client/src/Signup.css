@@ -1,0 +1,116 @@
+/* --- VARIABLES --- */
+:root {
+  --bg-cream: #FFFDF5; 
+  --border-thick: 3px solid #000000;
+  --shadow-hard: 5px 5px 0px #000000;
+  --accent-yellow: #FFD700;
+}
+
+/* CENTERED CONTAINER */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-cream);
+  font-family: 'Patrick Hand', cursive;
+  background-image: radial-gradient(#ccc 1px, transparent 1px);
+  background-size: 25px 25px;
+  padding: 20px; /* Prevents edge touching on small screens */
+}
+
+/* THE NOTEBOOK CARD */
+.auth-card {
+  width: 450px;
+  max-width: 100%;
+  background: white;
+  padding: 40px;
+  border: var(--border-thick);
+  border-radius: 15px;
+  box-shadow: var(--shadow-hard);
+  text-align: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tape Effect */
+.auth-card::before {
+  content: '';
+  position: absolute;
+  top: -15px; left: 50%;
+  width: 120px; height: 35px;
+  background: rgba(255,255,255, 0.9);
+  border: 1px solid #ccc;
+  transform: translateX(-50%) rotate(-1deg);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.auth-logo { width: 70px; margin-bottom: 5px; }
+
+.auth-card h1 {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 2.2rem;
+  margin: 5px 0;
+  color: black;
+}
+
+.auth-card p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* INPUTS */
+.input-group { margin-bottom: 15px; text-align: left; }
+
+.input-group label {
+  display: block; font-weight: 900; font-size: 1rem;
+  margin-bottom: 5px; color: black;
+}
+
+.input-group input {
+  width: 100%; padding: 10px;
+  border: var(--border-thick); border-radius: 8px;
+  font-family: 'Patrick Hand', cursive; font-size: 1.2rem; font-weight: bold;
+  background: #fff;
+}
+.input-group input:focus {
+  outline: none; background: #FFF8DC;
+}
+
+/* BUTTON */
+.cta-btn {
+  width: 100%; padding: 12px;
+  background: black; color: white;
+  border: none; border-radius: 10px;
+  font-family: 'Permanent Marker', cursive; font-size: 1.3rem;
+  cursor: pointer; margin-top: 10px;
+  box-shadow: 3px 3px 0px rgba(0,0,0,0.3);
+}
+.cta-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px black;
+}
+
+/* --- THE SWITCH LINKS (Fixed visibility) --- */
+.switch-link {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 2px dashed #ccc; /* Visible separator line */
+  font-size: 1.1rem;
+  color: #000;
+  font-weight: bold;
+}
+
+.switch-link a {
+  color: black;
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  margin-left: 5px;
+  background: #FFD700; /* Highlight the link so it pops */
+  padding: 0 5px;
+}

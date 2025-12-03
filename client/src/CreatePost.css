@@ -1,0 +1,124 @@
+/* --- THE INVISIBLE OVERLAY --- */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.5); /* Dimmed background */
+  backdrop-filter: blur(2px); /* Blur effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Make sure this is ON TOP of everything */
+}
+
+/* --- THE SKETCHBOOK PAGE --- */
+.modal-sketchbook {
+  background: #FFFDF5; /* Cream paper */
+  padding: 40px;
+  width: 500px;
+  max-width: 90%;
+  border: 3px solid #000;
+  border-radius: 10px;
+  box-shadow: 8px 8px 0px #000;
+  position: relative;
+  font-family: 'Patrick Hand', cursive;
+  z-index: 10000; /* Higher than the overlay */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-sketchbook h2 {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 2rem;
+  margin: 0 0 10px 0;
+  text-align: center;
+  color: black;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+  position: absolute;
+  top: 10px; right: 10px;
+  background: #000;
+  color: white;
+  border: none;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-family: 'Permanent Marker';
+  z-index: 10001; /* Highest priority */
+}
+.close-btn:hover { background: #ff4444; }
+
+/* --- FORM ELEMENTS --- */
+.create-post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+  z-index: 10001; /* Ensure inputs are clickable */
+}
+
+.sketch-input, .sketch-select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: white;
+  color: black;
+}
+
+.sketch-textarea {
+  width: 100%;
+  height: 120px;
+  padding: 12px;
+  border: 2px solid #000;
+  border-radius: 8px;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: white;
+  resize: none;
+  color: black;
+}
+
+/* --- THE SUBMIT BUTTON --- */
+.post-btn {
+  width: 100%;
+  padding: 15px;
+  background: #000;
+  color: white;
+  font-family: 'Permanent Marker', cursive;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px rgba(0,0,0,0.2);
+  transition: transform 0.1s;
+  
+  /* FORCE CLICKABILITY */
+  position: relative; 
+  z-index: 10002; 
+  pointer-events: auto; 
+}
+
+.post-btn:hover {
+  background: #333;
+  transform: translate(-2px, -2px);
+  box-shadow: 5px 5px 0px #000;
+}
+
+.post-btn:active {
+  transform: translate(0, 0);
+  box-shadow: none;
+}
+
+.post-btn:disabled {
+  background: #777;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

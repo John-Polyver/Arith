@@ -1,0 +1,75 @@
+.onboarding-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  font-family: 'Patrick Hand', cursive; /* Using the handwriting font */
+  /* Graph paper background */
+  background-image: radial-gradient(#ddd 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+h1 {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  transform: rotate(-2deg); /* Tilted title */
+}
+
+p {
+  font-size: 1.5rem;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.option-card {
+  width: 150px;
+  padding: 30px;
+  font-size: 1.5rem;
+  text-align: center;
+  border: 3px solid black;
+  /* Fun uneven corners */
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  cursor: pointer;
+  background: white;
+  transition: all 0.2s;
+}
+
+.option-card:hover {
+  transform: scale(1.05) rotate(2deg);
+  background: #f0f0f0;
+}
+
+/* When selected, fill it in black! */
+.option-card.picked {
+  background: black;
+  color: white;
+  border-color: black;
+  transform: rotate(-3deg) scale(1.1);
+  box-shadow: 5px 5px 0px rgba(0,0,0,0.2);
+}
+
+.finish-btn {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 1.5rem;
+  padding: 15px 40px;
+  background: white;
+  border: 3px solid black;
+  cursor: pointer;
+  box-shadow: 5px 5px 0px black; /* Hard shadow */
+  transition: transform 0.1s;
+}
+
+.finish-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 3px 3px 0px black;
+}

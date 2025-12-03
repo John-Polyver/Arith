@@ -1,0 +1,31 @@
+:root {
+  /* Your Logo Colors */
+  --primary-dark: #0052D4;   /* Deep Blue */
+  --primary-light: #4364F7;  /* Cyan/Blue mix */
+  --accent: #6FB1FC;         /* Light Blue */
+  
+  --bg-color: #f0f4f8;       /* Very light grey-blue background */
+  --text-main: #333;
+  --white: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Make buttons look like your logo (Gradient) */
+button {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+  color: white;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px); /* Slight lift effect */
+  box-shadow: 0 4px 15px rgba(0, 82, 212, 0.3);
+}
